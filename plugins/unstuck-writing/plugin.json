@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "unstuck-writing",
+  "version": "0.1.0",
+  "description": "Agent skills for writing: natural Japanese, readable long-form prose, and actionable progress reports.",
+  "author": {
+    "name": "halqme",
+    "url": "https://github.com/halqme"
+  },
+  "homepage": "https://github.com/halqme/plugins/tree/main/plugins/unstuck-writing",
+  "repository": "https://github.com/halqme/plugins",
+  "license": "MIT",
+  "keywords": ["skills", "writing", "japanese", "prose", "technical-writing"],
+  "extensions": {
+    "io.github.halqme.plugins": {
+      "category": "Productivity"
+    }
+  }
+}

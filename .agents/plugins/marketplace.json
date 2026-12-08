@@ -1,0 +1,44 @@
+{
+  "name": "halqme",
+  "interface": {
+    "displayName": "halqme"
+  },
+  "plugins": [
+    {
+      "name": "coding",
+      "source": {
+        "source": "local",
+        "path": "./plugins/coding"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "linear-accelerator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/linear-accelerator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "unstuck-writing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/unstuck-writing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

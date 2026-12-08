@@ -1,0 +1,16 @@
+amends "package://github.com/jdx/hk/releases/download/v2.15.0/hk@2.15.0#/Config.pkl"
+// Using a coding agent? See https://hk.jdx.dev/agents
+
+steps {
+    // Marketplaces and the README plugin list must match plugins/*/plugin.json.
+    ["sync"] {
+        check = "scripts/sync.js --check"
+        fix = "scripts/sync.js"
+        stage = List(".claude-plugin/marketplace.json", ".agents/plugins/marketplace.json", "README.md")
+    }
+    ["bun-fmt"] {
+        depends = List("sync")
+        check = "bun fmt --check"
+        fix = "bun fmt"
+    }
+}

@@ -1,0 +1,68 @@
+{
+  "name": "halqme",
+  "owner": {
+    "name": "halqme",
+    "url": "https://github.com/halqme"
+  },
+  "metadata": {
+    "description": "halqme's agent plugins: Linear coordination and skills for coding and writing"
+  },
+  "plugins": [
+    {
+      "name": "coding",
+      "version": "0.1.0",
+      "description": "Agent skills for programming work: deciding where knowledge from a change belongs, designing tests, and writing commit messages.",
+      "author": {
+        "name": "halqme",
+        "url": "https://github.com/halqme"
+      },
+      "homepage": "https://github.com/halqme/plugins/tree/main/plugins/coding",
+      "repository": "https://github.com/halqme/plugins",
+      "license": "MIT",
+      "keywords": ["skills", "testing", "git", "documentation"],
+      "source": "./plugins/coding"
+    },
+    {
+      "name": "linear-accelerator",
+      "version": "0.6.1",
+      "description": "Linear as the single source of truth for agents and humans. A thin pointer: the rules live in Linear documents that the team keeps current.",
+      "author": {
+        "name": "halqme",
+        "url": "https://github.com/halqme"
+      },
+      "homepage": "https://github.com/halqme/plugins/tree/main/plugins/linear-accelerator",
+      "repository": "https://github.com/halqme/plugins",
+      "license": "MIT",
+      "keywords": [
+        "linear",
+        "multi-agent",
+        "coordination",
+        "handoff",
+        "github-issues",
+        "code-review",
+        "mcp"
+      ],
+      "source": "./plugins/linear-accelerator"
+    },
+    {
+      "name": "unstuck-writing",
+      "version": "0.1.0",
+      "description": "Agent skills for writing: natural Japanese, readable long-form prose, and actionable progress reports.",
+      "author": {
+        "name": "halqme",
+        "url": "https://github.com/halqme"
+      },
+      "homepage": "https://github.com/halqme/plugins/tree/main/plugins/unstuck-writing",
+      "repository": "https://github.com/halqme/plugins",
+      "license": "MIT",
+      "keywords": [
+        "skills",
+        "writing",
+        "japanese",
+        "prose",
+        "technical-writing"
+      ],
+      "source": "./plugins/unstuck-writing"
+    }
+  ]
+}
