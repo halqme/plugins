@@ -10,7 +10,7 @@ and the other [compatible clients](https://agent-plugins.org/compatible-clients)
 | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | [`coding`](plugins/coding/)                         | Agent skills for programming work: deciding where knowledge from a change belongs, designing tests, and writing commit messages.            |
 | [`linear-accelerator`](plugins/linear-accelerator/) | Linear as the single source of truth for agents and humans. A thin pointer: the rules live in Linear documents that the team keeps current. |
-| [`unstuck-writing`](plugins/unstuck-writing/)       | Agent skills for writing: natural Japanese, readable long-form prose, and actionable progress reports.                                      |
+| [`unstuck-writing`](plugins/unstuck-writing/)       | Agent skills for writing: paragraph writing from scratch, natural Japanese, readable long-form prose, and actionable progress reports.      |
 
 <!-- /sync:plugins -->
 

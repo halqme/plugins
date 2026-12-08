@@ -46,8 +46,8 @@
     },
     {
       "name": "unstuck-writing",
-      "version": "0.1.0",
-      "description": "Agent skills for writing: natural Japanese, readable long-form prose, and actionable progress reports.",
+      "version": "0.2.0",
+      "description": "Agent skills for writing: paragraph writing from scratch, natural Japanese, readable long-form prose, and actionable progress reports.",
       "author": {
         "name": "halqme",
         "url": "https://github.com/halqme"
@@ -59,6 +59,7 @@
         "skills",
         "writing",
         "japanese",
+        "paragraph-writing",
         "prose",
         "technical-writing"
       ],
