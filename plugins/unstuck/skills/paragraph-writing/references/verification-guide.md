@@ -41,7 +41,7 @@ During the tree reconstruction test, trace where the chain rejoins the higher-le
 
 ## 3. Granularity check table template (Check 6)
 
-Extract every topic sentence into a table to inspect correspondence, uniformity, and support balance (aim for roughly 4–8 sentences per paragraph):
+Extract every topic sentence into a table to inspect correspondence, uniformity, and support balance (aim for roughly 4–8 sentences per prose-only paragraph; paragraphs backed by a table, list, or figure may have fewer prose sentences because the visual carries the support):
 
 | #   | Overview item | Topic sentence                  | Support count | Notes                                         |
 | --- | ------------- | ------------------------------- | ------------- | --------------------------------------------- |
