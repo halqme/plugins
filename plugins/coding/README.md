@@ -8,8 +8,6 @@ Agent skills for programming work.
 | [`test-design`](skills/test-design/)           | Design and review tests around observable behavior and important boundaries. |
 | [`better-commit`](skills/better-commit/)       | Draft commit messages that explain a change's purpose and rationale.         |
 
-Some skills include `references/` for supporting material or `evals/` for evaluation examples.
-
 ## Install
 
 ```sh

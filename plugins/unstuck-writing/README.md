@@ -8,7 +8,7 @@ Agent skills for writing.
 | [`natural-japanese-writing`](skills/natural-japanese-writing/) | Draft or revise natural Japanese for the reader and context, preserving meaning and intentional style. |
 | [`shape-actionable-output`](skills/shape-actionable-output/)   | Present multi-step work and guidance so the next action is clear.                                      |
 
-Some skills include `references/` for supporting material or `evals/` for evaluation examples.
+`natural-japanese-writing` includes `references/` for supporting material.
 
 ## Install
 
