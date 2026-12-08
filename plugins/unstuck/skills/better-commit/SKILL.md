@@ -1,6 +1,6 @@
 ---
 name: better-commit
-description: Use when drafting or revising a Git commit message for a concrete, coherent change. Writes the commit-specific what and why in the repository's established style. Does not stage, commit, or split changes.
+description: Use when drafting or revising a Git commit message for a concrete, coherent change. Writes the commit-specific what and why in the repository's established style. Does not stage or split changes; commits it creates are unsigned.
 ---
 
 # Write a Commit Message
@@ -43,3 +43,11 @@ functions, or edit steps.
 For a breaking change, use the repository's notation (commonly `!`) and state
 the migration impact. Add issue references or trailers only when the
 repository or user calls for them; never fabricate them.
+
+## Committing
+
+When you also create the commit, do not sign it. A signature attests that the
+person behind the key made the commit, so a commit an agent made on its own
+must not carry it. Pass `--no-gpg-sign` to `git commit` and to any other
+command that writes commits (`commit --amend`, `merge`, `rebase`,
+`cherry-pick`, `revert`).
