@@ -9,20 +9,6 @@
   },
   "plugins": [
     {
-      "name": "coding",
-      "version": "0.1.0",
-      "description": "Agent skills for programming work: deciding where knowledge from a change belongs, designing tests, and writing commit messages.",
-      "author": {
-        "name": "halqme",
-        "url": "https://github.com/halqme"
-      },
-      "homepage": "https://github.com/halqme/plugins/tree/main/plugins/coding",
-      "repository": "https://github.com/halqme/plugins",
-      "license": "MIT",
-      "keywords": ["skills", "testing", "git", "documentation"],
-      "source": "./plugins/coding"
-    },
-    {
       "name": "linear-accelerator",
       "version": "0.6.1",
       "description": "Linear as the single source of truth for agents and humans. A thin pointer: the rules live in Linear documents that the team keeps current.",
@@ -45,14 +31,14 @@
       "source": "./plugins/linear-accelerator"
     },
     {
-      "name": "unstuck-writing",
-      "version": "0.2.0",
-      "description": "Agent skills for writing: paragraph writing from scratch, natural Japanese, readable long-form prose, and actionable progress reports.",
+      "name": "unstuck",
+      "version": "0.3.0",
+      "description": "Agent skills that keep writing and code changes from getting stuck: paragraph writing, natural Japanese, readable prose, actionable reports, knowledge placement, test design, and commit messages.",
       "author": {
         "name": "halqme",
         "url": "https://github.com/halqme"
       },
-      "homepage": "https://github.com/halqme/plugins/tree/main/plugins/unstuck-writing",
+      "homepage": "https://github.com/halqme/plugins/tree/main/plugins/unstuck",
       "repository": "https://github.com/halqme/plugins",
       "license": "MIT",
       "keywords": [
@@ -61,9 +47,12 @@
         "japanese",
         "paragraph-writing",
         "prose",
-        "technical-writing"
+        "technical-writing",
+        "testing",
+        "git",
+        "documentation"
       ],
-      "source": "./plugins/unstuck-writing"
+      "source": "./plugins/unstuck"
     }
   ]
 }

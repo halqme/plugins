@@ -6,11 +6,10 @@ and the other [compatible clients](https://agent-plugins.org/compatible-clients)
 
 <!-- sync:plugins -->
 
-| Plugin                                              | What it adds                                                                                                                                |
-| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`coding`](plugins/coding/)                         | Agent skills for programming work: deciding where knowledge from a change belongs, designing tests, and writing commit messages.            |
-| [`linear-accelerator`](plugins/linear-accelerator/) | Linear as the single source of truth for agents and humans. A thin pointer: the rules live in Linear documents that the team keeps current. |
-| [`unstuck-writing`](plugins/unstuck-writing/)       | Agent skills for writing: paragraph writing from scratch, natural Japanese, readable long-form prose, and actionable progress reports.      |
+| Plugin                                              | What it adds                                                                                                                                                                                        |
+| --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`linear-accelerator`](plugins/linear-accelerator/) | Linear as the single source of truth for agents and humans. A thin pointer: the rules live in Linear documents that the team keeps current.                                                         |
+| [`unstuck`](plugins/unstuck/)                       | Agent skills that keep writing and code changes from getting stuck: paragraph writing, natural Japanese, readable prose, actionable reports, knowledge placement, test design, and commit messages. |
 
 <!-- /sync:plugins -->
 
@@ -21,9 +20,8 @@ and the other [compatible clients](https://agent-plugins.org/compatible-clients)
 ```sh
 # Claude Code
 /plugin marketplace add halqme/plugins
-/plugin install coding@halqme
 /plugin install linear-accelerator@halqme
-/plugin install unstuck-writing@halqme
+/plugin install unstuck@halqme
 
 # Codex
 codex plugin marketplace add halqme/plugins   # then install from /plugins
