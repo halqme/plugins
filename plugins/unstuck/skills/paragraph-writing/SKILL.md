@@ -30,12 +30,15 @@ Each step leaves a file in `./draft/`. Writing the intermediate artifacts is the
 
 ### Revising an existing draft
 
-When rebuilding or revising an existing draft, diagnose its structure before editing wording:
+When rebuilding or revising an existing draft, read it before restructuring it. The original's claims include their weight: which point is the conclusion, which is a concession or caveat, and which results the author puts forward. Restructuring may move them; it must not promote or demote them.
 
-1. Extract the overview and each paragraph's topic sentence (or infer its main claim if none is explicit). Save them to `./draft/topics.md` and the reconstructed tree to `./draft/outline.md`.
-2. Run a **reader review** on `topics.md` (see [Reader review](#reader-review)), then the **Skim test** (Check 1) and **Tree reconstruction test** (Check 7) on the existing text.
-3. If both pass, you may keep the existing paragraph structure and move directly to Steps 6–7 or targeted edits.
-4. If either fails, return to **Step 2** and rebuild the outline—including merging, splitting, or reordering paragraphs—while preserving the original draft's facts and claims.
+1. **Ask what the author is saying.** Have the reader (see [Reader review](#reader-review)) read the original draft and answer: what is the author's main point, which points support it, which are concessions or secondary, and which concrete results the author puts forward. Record the answer in `./draft/outline.md` as the original's claim hierarchy.
+   - If the answer is clear and grounded in the text, it fixes the overview for Step 1: the same conclusion, concessions kept as concessions, and the results the original puts forward kept in the overview.
+   - If the reader cannot settle the main point, or settles on one you would not, the author's intent is ambiguous. If you can ask the user, show the candidate overview and the top level of the tree and ask one question about which point leads. If you cannot ask, choose and record the assumption in `./draft/check.md`.
+2. Extract the overview and each paragraph's topic sentence (or infer its main claim if none is explicit). Save them to `./draft/topics.md` and the reconstructed tree to `./draft/outline.md`.
+3. Run a **reader review** on `topics.md`, then the **Skim test** (Check 1) and **Tree reconstruction test** (Check 7) on the existing text.
+4. If both pass, you may keep the existing paragraph structure and move directly to Steps 6–7 or targeted edits.
+5. If either fails, return to **Step 2** and rebuild the outline—including merging, splitting, or reordering paragraphs—while preserving the original draft's facts, claims, and claim hierarchy.
 
 ### Step 0: [Setup] Prepare a draft workspace
 
@@ -78,7 +81,8 @@ Sentences fall into four types; only **abstract factual statements** and **argua
 
 Match every topic sentence's granularity to its corresponding item in the overview.
 
-- A topic sentence must make sense when read right after the previous topic sentence, without the supporting sentences in between. Refer to earlier material by name ("the manual approval step"), not by a demonstrative or "the same …" that points into the previous paragraph's support.
+- A topic sentence must make sense when read right after the previous topic sentence, without the supporting sentences in between. A demonstrative that points back to earlier topic sentences ("these two problems") is fine, because a skimming reader has just read them. When the referent appears only in the previous paragraph's support, name it instead ("the manual approval step").
+- Keep each topic sentence to its one claim, stated plainly. Do not pack the background, the cause, and the result into it to make it self-contained; that context belongs in the overview or the supporting sentences.
 - Do not introduce a label, option name, or term in a topic sentence before the reader has been told what it stands for.
 - Save the overview and the topic sentences, in order and with nothing else, to `./draft/topics.md`, then run the first **reader review** on it before writing any supporting sentences. Fixing structure here is far cheaper than after the body exists.
 
@@ -108,7 +112,7 @@ Open each sentence with **known information** (already introduced earlier or sha
 
 - Apply the same known-to-new progression at both the sentence level and the paragraph level.
 - Because sentence ends are emphasis positions, place the key point of the new information at the very end.
-- In topic sentences, put the known information in by name rather than with a demonstrative, so the topic sentence still reads correctly when skimmed alone (see Step 3).
+- In topic sentences, the known information must be something a skimming reader has seen: the overview or an earlier topic sentence (see Step 3).
 
 ## Reader review
 
@@ -136,6 +140,7 @@ Compare the reader's summary with your overview. A mismatch is a structural defe
 2. Where a sentence or paragraph felt off-topic, out of order, or repetitive.
 3. Where it was tempted to skip ahead, and why.
 4. Its summary of the conclusion, as in the first review.
+5. When revising an existing draft: the same main-point question it answered for the original. Compare the two answers. A point promoted, demoted, or dropped relative to the original's claim hierarchy is a structural defect, even if every fact is still present.
 
 **Acting on reports.** Record each report and your response in `./draft/check.md`. Fix structural problems at the responsible step (see the rollback map in [verification-guide.md](./references/verification-guide.md)), then have the reader read the revised file again. Repeat until the reader's summary matches the overview and the remaining notes are minor or matters of taste. Do not stop just to save effort while a structural problem remains, and do not keep iterating once the reports no longer surface anything structural.
 
@@ -164,6 +169,7 @@ Finish only when all of the following hold:
 - `./draft/outline.md`, `topics.md`, `draft.md`, and `check.md` exist and reflect the final text.
 - The reader's mental model, scope, and overview paragraph are settled.
 - The latest reader review's summary matches the overview, and no structural issue from it remains open.
+- When revising, the rewrite's main point and claim hierarchy match the original's (or the user's stated choice, or the assumption recorded in `check.md`).
 - The overview and topic sentences alone carry the conclusion and logical flow.
 - Every paragraph has one topic, a valid topic sentence, and What/Why/How support (in prose, or via a table, list, or figure with prose limited to interpretation, causality, or exceptions) in one consistent order.
 - Adjacent transitions are clear, and peer paragraphs share direction, granularity, and internal order.
