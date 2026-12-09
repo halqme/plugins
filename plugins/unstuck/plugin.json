@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "unstuck",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Agent skills that keep writing and code changes from getting stuck: paragraph writing, natural Japanese, readable prose, actionable reports, knowledge placement, test design, and commit messages.",
   "author": {
     "name": "halqme",
