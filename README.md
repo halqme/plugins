@@ -6,10 +6,10 @@ and the other [compatible clients](https://agent-plugins.org/compatible-clients)
 
 <!-- sync:plugins -->
 
-| Plugin                                              | What it adds                                                                                                                                                                                        |
-| --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`linear-accelerator`](plugins/linear-accelerator/) | Linear as the single source of truth for agents and humans. A thin pointer: the rules live in Linear documents that the team keeps current.                                                         |
-| [`unstuck`](plugins/unstuck/)                       | Agent skills that keep writing and code changes from getting stuck: paragraph writing, natural Japanese, readable prose, actionable reports, knowledge placement, test design, and commit messages. |
+| Plugin                                              | What it adds                                                                                                                                                                                         |
+| --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`linear-accelerator`](plugins/linear-accelerator/) | Linear as the single source of truth for agents and humans. A thin pointer: the rules live in Linear documents that the team keeps current.                                                          |
+| [`unstuck`](plugins/unstuck/)                       | Agent skills that keep writing and code changes from getting stuck: paragraph writing, factual writing, natural Japanese, actionable reports, knowledge placement, test design, and commit messages. |
 
 <!-- /sync:plugins -->
 

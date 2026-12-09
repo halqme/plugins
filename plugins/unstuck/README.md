@@ -4,14 +4,16 @@ Agent skills that keep writing and code changes from getting stuck.
 
 ## Writing
 
-| Skill                                                          | Purpose                                                                                                        |
-| -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| [`cognitive-rhythm-writing`](skills/cognitive-rhythm-writing/) | Improve the progression of explanatory long-form prose without manufacturing drama.                            |
-| [`natural-japanese-writing`](skills/natural-japanese-writing/) | Draft or revise natural Japanese for the reader and context, preserving meaning and intentional style.         |
-| [`paragraph-writing`](skills/paragraph-writing/)               | Write clear, logical prose from scratch using paragraph writing, from tree outline to structural verification. |
-| [`shape-actionable-output`](skills/shape-actionable-output/)   | Present multi-step work and guidance so the next action is clear.                                              |
+| Skill                                                          | Purpose                                                                                                                                       |
+| -------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`paragraph-writing`](skills/paragraph-writing/)               | Co-author or restructure continuous prose by connecting technical communication, cognitive rhythm, and verified domain facts via `topics.md`. |
+| [`factual-writing`](skills/factual-writing/)                   | Keep claims grounded in primary sources, direct observations, accurate causal strength, and consistent terminology.                           |
+| [`natural-japanese-writing`](skills/natural-japanese-writing/) | Polish or translate Japanese wording, syntax, and register while preserving established facts and structure.                                  |
+| [`shape-actionable-output`](skills/shape-actionable-output/)   | Present multi-step work and guidance so the next action is clear.                                                                             |
 
-`natural-japanese-writing` includes `references/` for supporting material.
+When combining writing skills, settle structure and cognitive rhythm first with `paragraph-writing` (locking in `topics.md` with the user), then apply `factual-writing` and `natural-japanese-writing` together while drafting body prose rather than as separate post-passes that alter agreed structure.
+
+`factual-writing`, `natural-japanese-writing`, and `paragraph-writing` include `references/` for supporting material.
 
 ## Code changes
 
